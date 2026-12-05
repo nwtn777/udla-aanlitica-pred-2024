@@ -1,2 +1,4 @@
 *.py
 desktop.ini
+# Entorno virtual
+.venv/
